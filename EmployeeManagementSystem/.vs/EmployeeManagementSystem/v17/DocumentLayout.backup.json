@@ -1,0 +1,805 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.domain\\models\\enums\\roletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|solutionrelative:employeemanagementsystem.domain\\models\\enums\\roletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.domain\\models\\enums\\leaverequeststatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|solutionrelative:employeemanagementsystem.domain\\models\\enums\\leaverequeststatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.domain\\models\\entities\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|solutionrelative:employeemanagementsystem.domain\\models\\entities\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.domain\\models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|solutionrelative:employeemanagementsystem.domain\\models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.domain\\models\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|solutionrelative:employeemanagementsystem.domain\\models\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.domain\\models\\entities\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|solutionrelative:employeemanagementsystem.domain\\models\\entities\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.domain\\models\\entities\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|solutionrelative:employeemanagementsystem.domain\\models\\entities\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672B99CA-CA68-441A-8104-76A8CDDFFC2F}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.infrastructure\\security\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{672B99CA-CA68-441A-8104-76A8CDDFFC2F}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|solutionrelative:employeemanagementsystem.infrastructure\\security\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672B99CA-CA68-441A-8104-76A8CDDFFC2F}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.infrastructure\\security\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{672B99CA-CA68-441A-8104-76A8CDDFFC2F}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|solutionrelative:employeemanagementsystem.infrastructure\\security\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672B99CA-CA68-441A-8104-76A8CDDFFC2F}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.infrastructure\\security\\jwtsettings..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{672B99CA-CA68-441A-8104-76A8CDDFFC2F}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|solutionrelative:employeemanagementsystem.infrastructure\\security\\jwtsettings..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\dtos\\user\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\dtos\\user\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\dtos\\user\\registeruserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\dtos\\user\\registeruserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\dtos\\user\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\dtos\\user\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\dtos\\user\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\dtos\\user\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\services\\attendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\services\\attendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\interfaces\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\interfaces\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\interfaces\\ileaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\interfaces\\ileaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\interfaces\\iattendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\interfaces\\iattendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\dtos\\leave\\leaverequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\dtos\\leave\\leaverequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\dtos\\leave\\applyleavedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\dtos\\leave\\applyleavedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\dtos\\leave\\approveleavedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\dtos\\leave\\approveleavedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\dtos\\attendance\\markattendancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\dtos\\attendance\\markattendancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\dtos\\attendance\\attendancerecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\dtos\\attendance\\attendancerecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\dtos\\attendance\\attendancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\dtos\\attendance\\attendancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|solutionrelative:employeemanagementsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\services\\leaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\services\\leaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.application\\dtos\\reports\\reportsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CCED30-702D-44DA-B14E-74D1D015D41A}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\dtos\\reports\\reportsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|solutionrelative:employeemanagementsystem.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.domain\\employeemanagementsystem.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{957236D8-478C-4608-95F7-A2B8AC27BCD7}|EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj|solutionrelative:employeemanagementsystem.domain\\employeemanagementsystem.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.api\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|solutionrelative:employeemanagementsystem.api\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.api\\controllers\\leavecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|solutionrelative:employeemanagementsystem.api\\controllers\\leavecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|solutionrelative:employeemanagementsystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.api\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|solutionrelative:employeemanagementsystem.api\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672B99CA-CA68-441A-8104-76A8CDDFFC2F}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{672B99CA-CA68-441A-8104-76A8CDDFFC2F}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|solutionrelative:employeemanagementsystem.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|solutionrelative:employeemanagementsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672B99CA-CA68-441A-8104-76A8CDDFFC2F}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.infrastructure\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{672B99CA-CA68-441A-8104-76A8CDDFFC2F}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|solutionrelative:employeemanagementsystem.infrastructure\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672B99CA-CA68-441A-8104-76A8CDDFFC2F}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.infrastructure\\employeemanagementsystem.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{672B99CA-CA68-441A-8104-76A8CDDFFC2F}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|solutionrelative:employeemanagementsystem.infrastructure\\employeemanagementsystem.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.api\\employeemanagementsystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{603FBF65-4539-4DA4-AEA1-F42D72F18463}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|solutionrelative:employeemanagementsystem.api\\employeemanagementsystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CFE8841-EB99-4FE8-8EC6-B45C089750CC}|EmployeeManagementSystem.UnitTestCases\\EmployeeManagementSystem.UnitTestCases.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.unittestcases\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CFE8841-EB99-4FE8-8EC6-B45C089750CC}|EmployeeManagementSystem.UnitTestCases\\EmployeeManagementSystem.UnitTestCases.csproj|solutionrelative:employeemanagementsystem.unittestcases\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672B99CA-CA68-441A-8104-76A8CDDFFC2F}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\alfre\\downloads\\stageoneproject\\stageoneproject-jwtauth\\employeemanagementsystem\\employeemanagementsystem.infrastructure\\migrations\\20250807112224_employeemanagementsystemmigratin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{672B99CA-CA68-441A-8104-76A8CDDFFC2F}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|solutionrelative:employeemanagementsystem.infrastructure\\migrations\\20250807112224_employeemanagementsystemmigratin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\Models\\Entities\\UserRole.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Domain\\Models\\Entities\\UserRole.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\Models\\Entities\\UserRole.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Domain\\Models\\Entities\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:48:22.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T17:50:29.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Security\\JwtService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Infrastructure\\Security\\JwtService.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Security\\JwtService.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Infrastructure\\Security\\JwtService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T04:12:06.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LeaveRequest.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\Models\\Entities\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Domain\\Models\\Entities\\LeaveRequest.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\Models\\Entities\\LeaveRequest.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Domain\\Models\\Entities\\LeaveRequest.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:47:09.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\Models\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Domain\\Models\\Entities\\Role.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\Models\\Entities\\Role.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Domain\\Models\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:47:33.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\Models\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Domain\\Models\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\Models\\Entities\\User.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Domain\\Models\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:47:56.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\Models\\Entities\\Attendance.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Domain\\Models\\Entities\\Attendance.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\Models\\Entities\\Attendance.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Domain\\Models\\Entities\\Attendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:46:43.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LeaveRequestStatus.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\Models\\Enums\\LeaveRequestStatus.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Domain\\Models\\Enums\\LeaveRequestStatus.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\Models\\Enums\\LeaveRequestStatus.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Domain\\Models\\Enums\\LeaveRequestStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:50:08.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RoleType.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\Models\\Enums\\RoleType.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Domain\\Models\\Enums\\RoleType.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\Models\\Enums\\RoleType.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Domain\\Models\\Enums\\RoleType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:50:34.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Security\\IJwtService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Infrastructure\\Security\\IJwtService.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Security\\IJwtService.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Infrastructure\\Security\\IJwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:42:01.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JwtSettings..cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Security\\JwtSettings..cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Infrastructure\\Security\\JwtSettings..cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Security\\JwtSettings..cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Infrastructure\\Security\\JwtSettings..cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T04:08:14.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\User\\UserDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\DTOs\\User\\UserDto.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\User\\UserDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\DTOs\\User\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T17:05:57.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\User\\RegisterUserDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\DTOs\\User\\RegisterUserDto.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\User\\RegisterUserDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\DTOs\\User\\RegisterUserDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T17:05:44.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\User\\LoginDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\DTOs\\User\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\User\\LoginDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\DTOs\\User\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T17:05:31.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\User\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\DTOs\\User\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\User\\AuthResponseDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\DTOs\\User\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T17:04:54.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AttendanceService.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Services\\AttendanceService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Services\\AttendanceService.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Services\\AttendanceService.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\Services\\AttendanceService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwBUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:50:54.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwBYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T17:19:01.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IReportService.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Interfaces\\IReportService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Interfaces\\IReportService.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Interfaces\\IReportService.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\Interfaces\\IReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:50:32.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ILeaveService.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Interfaces\\ILeaveService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Interfaces\\ILeaveService.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Interfaces\\ILeaveService.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\Interfaces\\ILeaveService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:50:16.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T17:02:18.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IAttendanceService.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Interfaces\\IAttendanceService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Interfaces\\IAttendanceService.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Interfaces\\IAttendanceService.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\Interfaces\\IAttendanceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:50:04.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LeaveRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\Leave\\LeaveRequestDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\DTOs\\Leave\\LeaveRequestDto.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\Leave\\LeaveRequestDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\DTOs\\Leave\\LeaveRequestDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:49:21.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ApplyLeaveDto.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\Leave\\ApplyLeaveDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\DTOs\\Leave\\ApplyLeaveDto.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\Leave\\ApplyLeaveDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\DTOs\\Leave\\ApplyLeaveDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:49:10.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ApproveLeaveDto.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\Leave\\ApproveLeaveDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\DTOs\\Leave\\ApproveLeaveDto.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\Leave\\ApproveLeaveDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\DTOs\\Leave\\ApproveLeaveDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:49:33.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MarkAttendanceDto.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\Attendance\\MarkAttendanceDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\DTOs\\Attendance\\MarkAttendanceDto.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\Attendance\\MarkAttendanceDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\DTOs\\Attendance\\MarkAttendanceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:48:41.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AttendanceRecordDto.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\Attendance\\AttendanceRecordDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\DTOs\\Attendance\\AttendanceRecordDto.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\Attendance\\AttendanceRecordDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\DTOs\\Attendance\\AttendanceRecordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:48:53.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AttendanceDto.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\Attendance\\AttendanceDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\DTOs\\Attendance\\AttendanceDto.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\Attendance\\AttendanceDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\DTOs\\Attendance\\AttendanceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:48:27.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.API\\Program.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Program.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:00:39.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Services\\UserService.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T17:35:40.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Services\\ReportService.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\Services\\ReportService.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwBYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:51:20.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LeaveService.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Services\\LeaveService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Services\\LeaveService.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Services\\LeaveService.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\Services\\LeaveService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:51:07.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ReportSummaryDto.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\Reports\\ReportSummaryDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\DTOs\\Reports\\ReportSummaryDto.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\Reports\\ReportSummaryDto.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Application\\DTOs\\Reports\\ReportSummaryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:49:48.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.API\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T04:47:05.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "EmployeeManagementSystem.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj",
+              "RelativeToolTip": "EmployeeManagementSystem.Domain\\EmployeeManagementSystem.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-07T09:45:39.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.API\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.API\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwCYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:53:00.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LeaveController.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Controllers\\LeaveController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.API\\Controllers\\LeaveController.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Controllers\\LeaveController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.API\\Controllers\\LeaveController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAkwEcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:52:44.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T04:16:04.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AttendanceController.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Controllers\\AttendanceController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.API\\Controllers\\AttendanceController.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Controllers\\AttendanceController.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.API\\Controllers\\AttendanceController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T04:35:21.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:56:08.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\appsettings.json",
+              "RelativeToolTip": "EmployeeManagementSystem.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-07T09:59:45.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Infrastructure\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Services\\UserService.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Infrastructure\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T04:31:05.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "EmployeeManagementSystem.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj",
+              "RelativeToolTip": "EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-07T09:54:58.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "EmployeeManagementSystem.API.csproj",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj",
+              "RelativeToolTip": "EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-07T10:02:27.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20250807112224_EmployeeManagementSystemMigratin.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Migrations\\20250807112224_EmployeeManagementSystemMigratin.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.Infrastructure\\Migrations\\20250807112224_EmployeeManagementSystemMigratin.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Migrations\\20250807112224_EmployeeManagementSystemMigratin.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.Infrastructure\\Migrations\\20250807112224_EmployeeManagementSystemMigratin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T11:22:24.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.UnitTestCases\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem.UnitTestCases\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\alfre\\Downloads\\StageOneProject\\StageOneProject-JWTAuth\\EmployeeManagementSystem\\EmployeeManagementSystem.UnitTestCases\\UnitTest1.cs",
+              "RelativeToolTip": "EmployeeManagementSystem.UnitTestCases\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:44:15.061Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
